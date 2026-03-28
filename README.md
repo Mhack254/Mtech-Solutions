@@ -1,2 +1,2 @@
 # Mtech-Solutions
-Home solution from cooling to cooking. 
+Home solutions from cooling to cooking. 
